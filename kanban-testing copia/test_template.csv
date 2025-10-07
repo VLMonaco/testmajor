@@ -1,0 +1,6 @@
+title,description,priority,assigned_to,column,tags,estimated_hours
+"Test User Login","Verify that users can log in with valid credentials","high","admin","To Do","login,authentication,security","2"
+"Test Password Reset","Check password reset functionality works correctly","medium","","To Do","password,security,email","3"
+"Test Dashboard Loading","Verify dashboard loads all widgets properly","low","","In Progress","dashboard,ui,performance","1"
+"Test Project Creation","Ensure new projects can be created successfully","high","admin","Testing","projects,create,validation","4"
+"Test File Upload","Verify file upload functionality in projects","medium","","Done","files,upload,storage","2.5"

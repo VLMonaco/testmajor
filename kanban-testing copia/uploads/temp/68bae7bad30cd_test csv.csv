@@ -1,0 +1,5 @@
+test_cases_template
+title;description;priority;assigned_to;column;tags;estimated_hours
+Test inserimento da csv 1;Descrizione 1;high;admin;To Do;login,authentication;2
+Test inserimento da csv 2;Descrizione 1;medium;;To Do;registration,validation;3
+Test inserimento da csv 2;Descrizione 1;low;;In Progress;database,infrastructure;1
